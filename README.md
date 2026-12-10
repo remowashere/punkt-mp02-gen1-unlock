@@ -70,7 +70,7 @@ Contacts & Calendar in the background.
 | Thing | Notes |
 |---|---|
 | A **1st-gen Punkt MP02** | Expendable. Unlock wipes it. |
-| A micro-USB cable | For `adb`/`fastboot`. |
+| A USB-C cable | For `adb`/`fastboot`. (A USB-C OTG adapter lets you attach a mouse for on-device use.) |
 | `adb` + `fastboot` | Android platform-tools. |
 | `python3` | For the DTB and dex patch scripts (stdlib only; `androguard` optional, for verification). |
 | [`vdexExtractor`](https://github.com/anestisb/vdexExtractor) | To de-quicken `services.vdex`. Built from source. |
