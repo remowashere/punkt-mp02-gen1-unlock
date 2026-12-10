@@ -1,0 +1,18 @@
+# Never commit vendor firmware or extracted images (copyright + size + privacy)
+*.img
+*.vdex
+*.odex
+*.art
+*.dex
+*.jar
+*.apk
+*.prof
+*.bin
+*.png
+
+# Local working dirs
+work/
+extract/
+dequick/
+out/
+*.log
