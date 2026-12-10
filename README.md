@@ -5,6 +5,8 @@ Notes and reproducible scripts for opening up a **first-generation Punkt MP02**
 forbids: **unlock the bootloader, read/write every partition, and `adb install`
 arbitrary apps** (including a CalDAV/CardDAV client such as DAVx5).
 
+<img width="601" height="669" alt="Scherm­afbeelding 2026-12-10 om 16 53 33" src="https://github.com/user-attachments/assets/eee137dc-0aa3-4c48-9002-a1a325182088" />
+
 > **This is for the 1st-gen MP02, not the "NG".** The 1st gen ships with ADB
 > enabled and, in Developer options, a **working "OEM unlocking" toggle**
 > (`ro.oem_unlock_supported=true`) — so the bootloader can actually be unlocked.
